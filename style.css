@@ -1,0 +1,835 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Science+Gothic:wght@100..900&display=swap');
+
+@font-face {
+  font-family: 'Borned';
+  src: url('./assets/font/Borned.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+:root {
+    --bg-color: #050505;
+    --neon-blue: #00d2ff;
+    --text-gray: #f0f6fc;
+}
+
+body {
+  margin: 0;
+  font-family: "Science Gothic", sans-serif;
+  color: #ffffff;
+  overflow-x: hidden;
+
+  background-color: #050505;
+  background-image:
+    radial-gradient(
+      circle at 110% -20%,
+      rgba(5, 180, 200, 0.45) 5%,
+      rgba(14, 16, 16, 0.941) 25%,
+      rgba(15, 15, 15, 0.893) 40%,
+      transparent 65%
+    );
+}
+
+
+/* --- Navigation --- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+}
+
+.logo img{
+    width: 168px;
+    height: 35px;
+
+}
+
+
+/* .logo span {
+    font-size: 0.6rem;
+    display: block;
+    color: var(--text-gray);
+    letter-spacing: 3px;
+} */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+nav ul li a.active {
+    color: var(--neon-blue);
+    border-bottom: 2px solid var(--neon-blue);
+    padding-bottom: 5px;
+    
+}
+
+/* Figma Notched Buttons */
+.auth-buttons button {
+  position: relative;
+  padding: 15px 50px;
+  margin-left: 10px;
+
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  /* color: white; */
+  cursor: pointer;
+
+  background: linear-gradient(
+    124deg,
+    #05B4C8,
+    #00376B
+  );
+
+  border: none;
+
+  clip-path: polygon(45% 12%, 75% 12%, 75% 0, 100% 0, 100% 50%, 86% 100%, 0 100%, 0 55%, 12% 0, 40% 0);}
+
+
+.auth-buttons button::after {
+  content: "";
+  position: absolute;
+  inset: 1.5px; /* BORDER THICKNESS */
+  background: #000;
+
+  clip-path: polygon(45% 12%, 75% 12%, 75% 0, 100% 0, 100% 50%, 86% 100%, 0 100%, 0 55%, 12% 0, 40% 0);  z-index: -1;
+}
+
+
+.auth-buttons button:hover {
+  box-shadow: 0 0 16px rgba(53, 62, 63, 0.8);
+}
+
+.auth-buttons button:hover {
+  box-shadow: 
+    0 0 16px rgba(202, 206, 208, 0.8),
+    0 0 30px rgba(43, 45, 45, 0.5);
+  background-position: 100% 50%;
+}
+
+.auth-buttons button:hover::after {
+  transform: translateX(100%);
+}
+
+
+
+.btn-signin{
+    color: #05B4C8;
+}
+
+.btn-signin:hover{
+    color: #ffffff;
+}
+
+.btn-signup{
+    color: #ffffff;
+}
+
+
+
+
+nav ul li a {
+  position: relative;
+  text-decoration: none;
+  color: #ffffff;
+  padding-bottom: 6px;
+  font-size: 14px;
+  font-weight: 300;
+  transition: color 0.3s ease;
+}
+
+/* Hover text color */
+nav ul li a:hover {
+  color: var(--neon-blue);
+  background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Gradient bottom border */
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  color: #00376B;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+/* Show on hover */
+nav ul li a:hover::after {
+  transform: scaleX(1);
+}
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    #05B4C8 0%,
+    #00376B 70%,
+    #000000 80%,
+   #00376B 100%
+  );
+ 
+
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+nav ul li a:hover::after {
+  transform: scaleX(1);
+}
+
+
+
+
+
+
+
+
+/* --- Hero Section --- */
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 50px 60px;
+    min-height: 80vh;
+    padding-bottom: 0px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-family: 'Borned',sans-serif;
+    font-size: 55px;
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.highlight {
+    color: var(--neon-blue);
+    background: linear-gradient(
+    124.93deg,
+    #05B4C8 12.67%,
+    #00376B 87.18%
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-content p {
+    color: var(--text-gray);
+    line-height: 1.6;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.invest-btn {
+    padding: 15px 25px;
+    border-radius: 30px;
+    border: none;
+  background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 400;
+    cursor: pointer;
+    font-family: 'Science Gothic';
+    margin: 20px;
+    /* box-shadow: 0 0 15px rgba(0, 210, 255, 0.4); */
+}
+
+
+
+/* --- Robot & Labels --- */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.hero-image img {
+    max-width: 100%;
+    z-index: 2;
+    /* animation: hero-image img 4s ease-in-out infinite; */
+}
+
+/* Figma Dots */
+.dots-left {
+    position: absolute;
+    left: 22%;
+    top: 50%;
+    width: 60px;
+    height: 10px;
+    /* background-image: radial-gradient(var(--neon-blue) 2px, transparent 2px);
+    background-size: 15px 15px; */
+    /* background-image: radial-gradient(var(--neon-blue) 2px, transparent 2px);
+    background-size: 15px 15px; */
+    gap: 5px;
+}
+
+.dots-right {
+    position: absolute;
+    right: 10%;
+    top: 24%;
+    width: 10px;
+    height: 80px;
+    /* background-image: radial-gradient(var(--neon-blue) 2px, transparent 2px);
+    background-size: 20px 20px; */
+}
+
+/* Labels */
+/* .floating-label {
+    position: absolute;
+    font-size: 0.85rem;
+    font-family: 'Orbitron', sans-serif;
+    z-index: 3;
+} */
+
+.label-left {
+    bottom: 15%;
+    left: -10%;
+    width: 160px;
+
+    padding-top: 10px;
+}
+
+.line-left{
+  right: 20px;
+}
+
+
+.arrow-up {
+    position: absolute;
+    right: 0;
+    top: -20px;
+    color: var(--neon-blue);
+}
+
+.label-right {
+    top: 60%;
+    right: -5%;
+    width: 140px;
+    /* border-left: 1px solid #ffffff; */
+    padding-left: 15px;
+}
+
+.arrow-down {
+    position: absolute;
+    top: -15px;
+    left: -10px;
+    color: var(--neon-blue);
+}
+
+.line-right{
+  position: relative;
+  right: -18px;
+  animation: none;
+}
+
+
+/* Floating Labels General Container */
+.floating-label {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    z-index: 3;
+    gap: 10px;
+}
+
+/* Left Label Position */
+.label-left {
+    bottom: 15%;
+    left: 0%;
+    align-items: flex-end; /* Line right side par dikhegi */
+}
+
+/* Right Label Position */
+.label-right {
+    top: 55%; 
+    right: -5%;
+    align-items: flex-start; /* Line left side par dikhegi */
+}
+
+/* The Circle Button (Dono ke liye same) */
+.circle-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  bottom: -8px;
+  cursor: pointer;
+  right: -2px;
+}
+
+.circle-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px; /* border thickness */
+  border-radius: 50%;
+  background: linear-gradient(
+    124.93deg,
+    #05B4C8 12.67%,
+    #00376B 87.18%
+  );
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+  linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.circle-btn:hover::before {
+  box-shadow: 0 0 10px rgba(5, 180, 200, 0.6);
+}
+
+
+.circle-btn span {
+    color: var(--neon-blue);
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+
+.circle-btn-left {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  bottom: -39px;
+  right: -27px;
+  cursor: pointer;
+}
+
+/* Gradient Border */
+.circle-btn-left::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px; /* border thickness */
+  border-radius: 50%;
+  background: linear-gradient(
+    124.93deg,
+    #05B4C8 12.67%,
+    #00376B 87.18%
+  );
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+
+.circle-btn-left span {
+    color: var(--neon-blue);
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+
+
+/* Connecting Line */
+/* .circle-btn::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    width: 1px;
+    height: 12px;
+    background-color: #ffffff;
+} */
+
+/* Text Styling */
+.label-text {
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 17px;
+    line-height: 1.4;
+    color: white;
+    text-transform: capitalize;
+    width: 200px;
+}
+
+/* Border positions for left and right text */
+.label-left .label-text {
+    /* border-top: 1px solid #444; Design ke hisaab se top line */
+    padding-top: 8px;
+    text-align: right;
+}
+
+.label-right .label-text {
+    /* border-left: 1px solid #444; Design ke hisaab se side line */
+    padding-left: 12px;
+    text-align: left;
+}
+
+
+
+
+nav ul li a {
+  position: relative;
+  text-decoration: none;
+  color: #ffffff;
+  padding-bottom: 6px;
+  font-size: 14px;
+  font-weight: 300;
+  transition: color 0.3s ease;
+}
+
+/* Hover text color */
+nav ul li a:hover {
+  color: var(--neon-blue);
+}
+
+/* Gradient bottom border */
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  color: #00376B;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    #00d2ff,
+    #00376B
+  );
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+/* Show on hover */
+nav ul li a:hover::after {
+  transform: scaleX(1);
+}
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    #00d2ff 0%,
+    #00d2ff 70%,
+    #000000 80%,
+    #00d2ff 100%
+  );
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+nav ul li a:hover::after {
+  transform: scaleX(1);
+}
+
+
+
+
+/* ///////////////////header end//////////////////////// */
+
+
+
+/* HAMBURGER ICON */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 3px;
+  background: #fff;
+  border-radius: 3px;
+}
+
+@media (max-width:1475px) {
+   
+}
+
+
+/* ---------- TABLET ---------- */
+@media (max-width: 1024px) {
+
+    .logo img{
+width: 100px;
+height: 25px;
+    }
+
+  nav {
+    padding: 18px 40px;
+  }
+
+  nav ul {
+    gap: 18px;
+  }
+
+ nav ul li a {
+  font-size: 18px;
+  }
+.auth-buttons button{
+    font-size: 10px;
+    padding: 8px 10px;
+}
+ 
+}
+
+/* Mobile auth item — hidden on desktop */
+.mobile-auth-item {
+  display: none;
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 1222px) {
+
+  nav {
+    padding: 16px 20px;
+    justify-content: space-between;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  /* Hide desktop auth buttons */
+  .desktop-auth {
+    display: none !important;
+  }
+
+  nav ul {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 28px 20px 32px;
+    background: #0a0a0a;
+    border-left: 1px solid rgba(5, 180, 200, 0.2);
+    border-bottom: 1px solid rgba(5, 180, 200, 0.2);
+    display: none;
+    z-index: 1000;
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  nav ul li {
+    width: 100%;
+    text-align: center;
+  }
+
+  nav ul li a {
+    font-size: 14px;
+  }
+
+  /* Mobile auth inside menu */
+  .mobile-auth-item {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .mobile-auth-item .auth-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+  }
+
+  /* Override clippath for mobile buttons */
+  .mobile-auth-item .auth-buttons button {
+    width: 100%;
+    max-width: 220px;
+    padding: 12px 0;
+    font-size: 12px;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1.5px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    clip-path: none !important;
+    transition: opacity 0.2s ease;
+  }
+
+  .mobile-auth-item .auth-buttons button::after {
+    display: none !important;
+  }
+
+  .mobile-auth-item .auth-buttons .btn-signin {
+    background: transparent;
+    border: 1.5px solid #05B4C8;
+    color: #05B4C8;
+  }
+
+  .mobile-auth-item .auth-buttons .btn-signup {
+    background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+    color: #fff;
+  }
+
+  .mobile-auth-item .auth-buttons button:hover {
+    opacity: 0.85;
+    box-shadow: none;
+  }
+
+  .dots-left, .dots-right, .floating-label {
+    display: none;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .hero {
+    padding: 40px 30px;
+    min-height: auto;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .hero-content p {
+    max-width: 100%;
+  }
+
+  .hero-image img {
+    width: 90%;
+  }
+
+  .label-left {
+    left: 5%;
+  }
+
+  .label-right {
+    right: 0;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .hero-content {
+    order: 1;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+    margin: 20px 0px;
+    text-align: left;
+  }
+
+  .invest-btn {
+    font-size: 16px;
+    padding: 12px 20px;
+    margin: 8px;
+  }
+
+  .hero-image {
+    order: 2;
+    margin-top: 40px;
+  }
+
+  .hero-image img {
+    width: 85%;
+  }
+
+  /* Hide floating elements on mobile */
+  .floating-label,
+  .dots-left,
+  .dots-right {
+    display: none;
+  }
+}
+
+
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 22px !important;
+  }
+
+
+  .hero-content p{
+    align-items: left;
+  }
+  .invest-btn {
+    width: 100%;
+    max-width: 260px;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  .btn-signin,
+  .btn-signup {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  
+}

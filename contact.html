@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Aerux</title>
+    <link rel="icon" type="image/x-icon" href="./footerright.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="index.html">
+      <div class="logo">
+        <img src="./assets/home/logo.png" alt="logo">
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#about-section">About</a></li>
+      <li><a href="index.html#feature-section">Feature</a></li>
+      <li><a href="index.html#how-it-works-section">How It Works</a></li>
+      <li><a href="index.html#faq-section">FAQ</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li class="mobile-auth-item">
+        <div class="auth-buttons">
+          <button class="btn-signin">SIGN IN</button>
+          <button class="btn-signup">SIGN UP</button>
+        </div>
+      </li>
+    </ul>
+    <div class="auth-buttons desktop-auth">
+      <button class="btn-signin">SIGN IN</button>
+      <button class="btn-signup">SIGN UP</button>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- Hero Banner -->
+  <section class="contact-hero">
+    <h1>GET IN <span class="highlight">TOUCH</span></h1>
+    <p>Have questions about AERUX? We're here to help you grow your financial future.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+
+    <!-- Info Cards -->
+    <div class="contact-cards">
+
+      <div class="contact-card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="url(#g1)" stroke-width="1.5">
+            <defs><linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#05B4C8"/><stop offset="100%" stop-color="#00376B"/></linearGradient></defs>
+            <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+        </div>
+        <h3>Email Us</h3>
+        <p>info@aeruxx.com</p>
+      </div>
+
+      <div class="contact-card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="url(#g2)" stroke-width="1.5">
+            <defs><linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#05B4C8"/><stop offset="100%" stop-color="#00376B"/></linearGradient></defs>
+            <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+        </div>
+        <h3>Our Location</h3>
+        <p>Global — Decentralized Network</p>
+      </div>
+
+      <div class="contact-card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="url(#g3)" stroke-width="1.5">
+            <defs><linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#05B4C8"/><stop offset="100%" stop-color="#00376B"/></linearGradient></defs>
+            <path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+          </svg>
+        </div>
+        <h3>Live Chat</h3>
+        <p>Available 24/7 on Telegram</p>
+      </div>
+
+    </div>
+
+    <!-- Form + Image -->
+    <div class="contact-main">
+
+      <div class="contact-form-wrap">
+        <h2>SEND A <span class="highlight">MESSAGE</span></h2>
+       <form 
+  class="contact-form" 
+  id="contactForm"
+  action="https://formsubmit.co/info@aeruxx.com"
+  method="POST"
+>
+
+  <!-- Hidden Settings -->
+  <input type="hidden" name="_subject" value="New Contact Message - Aerux">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+
+  <div class="form-row">
+
+    <div class="form-group">
+      <label>Full Name</label>
+      <input 
+        type="text" 
+        name="name"
+        placeholder="Your name" 
+        required
+      >
+    </div>
+
+    <div class="form-group">
+      <label>Email Address</label>
+      <input 
+        type="email" 
+        name="email"
+        placeholder="your@email.com" 
+        required
+      >
+    </div>
+
+  </div>
+
+  <div class="form-group">
+    <label>Subject</label>
+    <input 
+      type="text" 
+      name="subject"
+      placeholder="How can we help?" 
+      required
+    >
+  </div>
+
+  <div class="form-group">
+    <label>Message</label>
+    <textarea 
+      name="message"
+      rows="5" 
+      placeholder="Write your message here..." 
+      required
+    ></textarea>
+  </div>
+
+  <button type="submit" class="contact-submit-btn">
+    SEND MESSAGE
+  </button>
+
+</form>
+
+
+      </div>
+
+      <div class="contact-side-img">
+        <img src="./assets/faq/faqrobo.png" alt="Aerux Bot" class="side-robo">
+        <div class="side-glow"></div>
+        <div class="social-links">
+          <p class="social-title">FOLLOW US</p>
+          <div class="social-icons">
+            <a href="https://x.com/AeruxToken" class="social-icon-btn">
+              <img src="assets/footer/tw.png" alt="Twitter">
+            </a>
+            <a href="https://www.instagram.com/aerux_token/" class="social-icon-btn">
+              <img src="assets/footer/insta.png" alt="Instagram">
+            </a>
+            <a href="https://www.youtube.com/@AeruxURX" class="social-icon-btn">
+              <img src="assets/footer/teli.png" alt="YouTube">
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-container">
+    <div class="footer-main">
+      <div class="footer-left">
+        <img src="assets/home/logo.png" class="footer-logo" alt="logo">
+        <p class="footer-desc">Aerux is a next-generation Web3 platform that unifies entertainment, education, and earning into one decentralized ecosystem.</p>
+        <div class="footer-social">
+          <a href="https://x.com/AeruxToken"><img src="assets/footer/tw.png" alt="x"></a>
+          <a href="https://www.instagram.com/aerux_token/"><img src="assets/footer/insta.png" alt="instagram"></a>
+          <a href="https://www.youtube.com/@AeruxURX"><img src="assets/footer/teli.png" alt="youtube"></a>
+        </div>
+      </div>
+      <div class="footer-center">
+        <div class="footer-col">
+          <h4>RESOURCES</h4>
+          <a href="index.html">Home</a>
+          <a href="index.html#about-section">About</a>
+        </div>
+        <div class="footer-col">
+          <h4>IMPORTANT</h4>
+          <a href="">Sign In</a>
+          <a href="">Sign Up</a>
+        </div>
+        <div class="footer-col">
+          <h4>LEGAL</h4>
+          <a href="index.html#feature-section">Why Choose Aerux</a>
+          <a href="index.html#faq-section">FAQ</a>
+        </div>
+      </div>
+      <div class="footer-spacer"></div>
+      <div class="footer-right">
+        <img src="assets/footer/footerright.png" alt="aerux-glow">
+      </div>
+    </div>
+    <div class="footer-copyright">@2026 website. All Rights Reserved.</div>
+  </footer>
+
+</main>
+
+<!-- Thank You Modal -->
+<div class="ty-overlay" id="thankYouModal">
+  <div class="ty-box">
+    <div class="ty-glow"></div>
+    <div class="ty-icon">
+      <svg viewBox="0 0 52 52" fill="none">
+        <circle cx="26" cy="26" r="25" stroke="url(#cg)" stroke-width="1.5"/>
+        <path d="M14 27l8 8 16-16" stroke="url(#cg2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <defs>
+          <linearGradient id="cg" x1="0" y1="0" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#05B4C8"/><stop offset="1" stop-color="#00376B"/>
+          </linearGradient>
+          <linearGradient id="cg2" x1="14" y1="19" x2="38" y2="35" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#05B4C8"/><stop offset="1" stop-color="#00d2ff"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+    <h2>THANK <span class="highlight">YOU</span></h2>
+    <p>Your message has been received. Our team will get back to you shortly.</p>
+    <button class="ty-btn" id="modalClose">BACK TO HOME</button>
+  </div>
+</div>
+
+<script src="./script.js"></script>
+<script>
+  document.getElementById('contactForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+
+    const form = this;
+    const btn = form.querySelector('.contact-submit-btn');
+    btn.textContent = 'SENDING...';
+    btn.disabled = true;
+
+    const formData = {
+      name: form.name.value,
+      email: form.email.value,
+      subject: form.subject.value,
+      message: form.message.value
+    };
+
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/info@aeruxx.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(formData)
+      });
+
+      const result = await res.json();
+
+      if (result.success === 'true' || result.success === true) {
+        form.reset();
+        document.getElementById('thankYouModal').classList.add('active');
+      } else {
+        alert('Something went wrong. Please try again.');
+      }
+    } catch (err) {
+      alert('Network error. Please try again.');
+    } finally {
+      btn.textContent = 'SEND MESSAGE';
+      btn.disabled = false;
+    }
+  });
+
+  document.getElementById('modalClose').addEventListener('click', function() {
+    document.getElementById('thankYouModal').classList.remove('active');
+  });
+
+  document.getElementById('thankYouModal').addEventListener('click', function(e) {
+    if (e.target === this) this.classList.remove('active');
+  });
+</script>
+</body>
+</html>

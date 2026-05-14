@@ -1,0 +1,442 @@
+/* ===== CONTACT HERO ===== */
+.contact-hero {
+  text-align: center;
+  padding: 80px 60px 20px;
+}
+
+.contact-hero h1 {
+  font-family: 'Borned', sans-serif;
+  font-size: 58px;
+  font-weight: 400;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.contact-hero p {
+  color: #f0f6fc;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact-section {
+  padding: 60px 60px;
+}
+
+/* ===== INFO CARDS ===== */
+.contact-cards {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.contact-card {
+  flex: 1;
+  background: #0a0a0a;
+  border-radius: 16px;
+  padding: 32px 28px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.contact-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+  border-radius: inherit;
+  background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+}
+
+.card-icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 16px;
+}
+
+.card-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.contact-card h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 14px;
+  background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 8px;
+}
+
+.contact-card p {
+  color: #aaa;
+  font-size: 14px;
+  font-family: 'Science Gothic', sans-serif;
+}
+
+/* ===== MAIN FORM + SIDE ===== */
+.contact-main {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+/* ===== FORM ===== */
+.contact-form-wrap {
+  flex: 1.4;
+}
+
+.contact-form-wrap h2 {
+  font-family: 'Borned', sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 32px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+}
+
+.form-group label {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #05B4C8;
+}
+
+.form-group input,
+.form-group textarea {
+  background: #0a0a0a;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 18px;
+  color: #fff;
+  font-family: 'Science Gothic', sans-serif;
+  font-size: 14px;
+  outline: none;
+  position: relative;
+  box-shadow: inset 0 0 0 1.5px rgba(5, 180, 200, 0.25);
+  transition: box-shadow 0.3s ease;
+  resize: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  box-shadow: inset 0 0 0 1.5px #05B4C8, 0 0 12px rgba(5, 180, 200, 0.2);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #444;
+}
+
+/* ===== SUBMIT BUTTON — clippath style ===== */
+.contact-submit-btn {
+  position: relative;
+  padding: 16px 50px;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  color: white;
+  cursor: pointer;
+  border: none;
+  background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  clip-path: polygon(20px 0%, 100% 0%, calc(100% - 20px) 100%, 0% 100%);
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+}
+
+.contact-submit-btn:hover {
+  box-shadow: 0 0 24px rgba(5, 180, 200, 0.5);
+  transform: translateY(-2px);
+}
+
+/* ===== SIDE IMAGE ===== */
+.contact-side-img {
+  flex: 0.8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  gap: 30px;
+}
+
+.side-robo {
+  width: 260px;
+  position: relative;
+  z-index: 2;
+  animation: floatRobo 4s ease-in-out infinite;
+}
+
+.side-glow {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(5, 180, 200, 0.2) 0%, transparent 70%);
+  top: 30px;
+  z-index: 1;
+}
+
+/* ===== SOCIAL LINKS ===== */
+.social-links {
+  text-align: center;
+  z-index: 2;
+}
+
+.social-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 14px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+}
+
+.social-icon-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #0a0a0a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.social-icon-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+  border-radius: 50%;
+  background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.social-icon-btn:hover {
+  transform: scale(1.15);
+}
+
+.social-icon-btn img {
+  width: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .contact-hero {
+    padding: 40px 30px 0;
+  }
+  .contact-hero-content h1 {
+    font-size: 42px;
+  }
+  .contact-section {
+    padding: 40px 30px;
+  }
+  .contact-robo {
+    width: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-hero {
+    flex-direction: column;
+    padding: 30px 20px 0;
+    text-align: center;
+  }
+  .contact-hero-content h1 {
+    font-size: 32px;
+  }
+  .contact-hero-content p {
+    font-size: 14px;
+    max-width: 100%;
+  }
+  .contact-hero-img {
+    margin-top: 30px;
+  }
+  .contact-robo {
+    width: 200px;
+  }
+  .contact-section {
+    padding: 30px 20px;
+  }
+  .contact-cards {
+    flex-direction: column;
+  }
+  .contact-main {
+    flex-direction: column;
+  }
+  .contact-form-wrap {
+    width: 100%;
+  }
+  .form-row {
+    flex-direction: column;
+  }
+  .contact-side-img {
+    width: 100%;
+  }
+  .side-robo {
+    width: 180px;
+  }
+  .contact-submit-btn {
+    width: 100%;
+    text-align: center;
+    clip-path: polygon(15px 0%, 100% 0%, calc(100% - 15px) 100%, 0% 100%);
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-hero-content h1 {
+    font-size: 26px;
+  }
+  .contact-form-wrap h2 {
+    font-size: 26px;
+  }
+  .contact-hero h1 {
+   
+    font-size: 28px;
+  }
+}
+
+/* ===== THANK YOU MODAL ===== */
+.ty-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.ty-overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.ty-box {
+  position: relative;
+  background: #0a0a0a;
+  border-radius: 20px;
+  padding: 52px 48px;
+  text-align: center;
+  max-width: 420px;
+  width: 90%;
+  overflow: hidden;
+  transform: translateY(20px);
+  transition: transform 0.3s ease;
+}
+
+.ty-overlay.active .ty-box {
+  transform: translateY(0);
+}
+
+.ty-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+  border-radius: inherit;
+  background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.ty-glow {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(5, 180, 200, 0.15) 0%, transparent 70%);
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.ty-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 24px;
+}
+
+.ty-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.ty-box h2 {
+  font-family: 'Borned', sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 14px;
+}
+
+.ty-box p {
+  color: #aaa;
+  font-family: 'Science Gothic', sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.ty-btn {
+  padding: 13px 36px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: #fff;
+  background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.ty-btn:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}

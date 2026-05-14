@@ -1,0 +1,157 @@
+.arx-exact-layout {
+    /* background-color: #000; */
+    padding: 80px 5%;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: white;
+    background: radial-gradient(
+    ellipse at left,
+    #03646e80,
+    transparent 70%
+  );
+  padding-bottom: 0px;
+}
+
+.arx-main-container {
+    max-width: 1100px;
+    margin: 0 0;
+    gap: 50px;
+}
+
+.arx-title {
+    text-align: center;
+    letter-spacing: 4px;
+    margin-bottom: 70px;
+}
+
+.arx-cyan {   background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+ }
+
+.arx-flex-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 200px;
+    align-items: flex-start;
+    font-family: 'Science Gothic',sans-serif;
+}
+
+.arx-faq-stack { flex: 1.4; min-width: 320px; }
+.arx-img-col { flex: 1; display: flex; justify-content: center; }
+
+/* Har FAQ Group ke beech gap */
+.arx-faq-group {
+    margin-bottom: 30px; /* Space between questions */
+}
+
+/* Question Box with Clip-path */
+.arx-q-box {
+    position: relative;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    clip-path: polygon(0 0, 95% 0, 100% 35%, 100% 100%, 5% 100%, 0 65%);
+    z-index: 1;
+}
+
+/* BORDER LAYER */
+.arx-q-box::before {
+    font-size: 24px;
+    font-weight: 400;
+    color: #f0fcf0;
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:  #05B4C8;
+    /* background: linear-gradient(124.93deg, #4ac7ed, #00376B); */
+    clip-path: polygon(0 0, 95% 0, 100% 35%, 100% 100%, 5% 100%, 0 65%);
+    z-index: -2;
+}
+
+/* INNER BACKGROUND */
+.arx-q-box::after {
+    content: "";
+    position: absolute;
+    inset: 1.5px; /* BORDER THICKNESS */
+    background: #1F1F1F;
+    clip-path: polygon(0 0, 95% 0, 100% 35%, 100% 100%, 5% 100%, 0 65%);
+    z-index: -1;
+    transition: 0.3s;
+}
+
+.arx-faq-node.arx-expanded .arx-q-box::before {
+    box-shadow: 0 0 18px rgba(74, 199, 237, 0.8);
+}
+
+
+
+
+.arx-q-text { font-size: 18px; font-weight: 600; }
+.arx-plus { color: #4ac7ed; font-size: 24px; }
+
+/* Answer Box: Inner layout and narrow width */
+.arx-a-box {
+    width: 92%; /* Question se kam width */
+    margin: -5px auto 0; /* Neg margin se overlap aur auto se center */
+    background: #1F1F1F;
+    border: 2px solid #05B4C8;
+    border-top: none;
+    max-height: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.arx-a-box p {
+    padding: 15px 20px 10px; /* Padding for the text */
+    color: #f0fcf0;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* Active State Styles */
+.arx-faq-group.arx-active .arx-q-box {
+    background: #1F1F1F;
+    border-color: #4ac7ed;
+    box-shadow: inset 0 0 15px rgba(74, 199, 237, 0.1);
+}
+
+.arx-faq-group.arx-active .arx-a-box {
+    max-height: 200px;
+}
+
+/* Robot Animation */
+.arx-robot {
+    height: 650px;
+    max-width: 100%;
+    filter: drop-shadow(0 0 20px rgba(74, 199, 237, 0.3));
+    /* animation: arx-float 6s ease-in-out infinite; */
+}
+
+@keyframes arx-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@media (max-width: 850px) {
+    .arx-flex-content { flex-direction: column-reverse; }
+
+    .arx-robot{
+        max-width: 60%;
+        display: none;
+    }
+
+    .arx-q-text{
+        font-size: 16px;
+        font-weight: 400;
+    }
+    .arx-a-box p{
+        font-size: 14px;
+        font-weight: 300;
+    }
+    .arx-flex-content {
+        gap: 0px;
+    }
+}

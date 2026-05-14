@@ -1,0 +1,209 @@
+/* General Reset */
+.arx-page-body {
+    margin: 0;
+    padding: 0;
+    /* background-color: #030708; Deep black-blue background */
+        background: radial-gradient(
+    ellipse at right,
+    rgba(5, 180, 200, 0.35),
+    transparent 80%
+  );
+    color: #ffffff;
+    font-family: 'Rajdhani', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.arx-layout-wrapper {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    align-items: center;
+    padding: 20px 60px;
+    padding-bottom: 0px;
+}
+
+/* Typography */
+.arx-main-headline {
+    font-family: 'Borned', sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 50px;
+}
+
+.que{
+    font-family: 'Science Gothic',sans-serif;
+}
+
+
+.arx-brand-color {
+   background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.arx-info-section {
+    flex: 1.2;
+    height: 570px;
+}
+
+.arx-features-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 30px;
+}
+
+.arx-feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.arx-icon-circle {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #4fc3f7;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 5px;
+    box-shadow: 0 0 8px rgba(79, 195, 247, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+
+.arx-icon-circle img{
+    width: 20px;
+    height: 20px;
+}
+
+
+.arx-feature-name {
+    width: 250px;
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+   
+}
+
+.arx-feature-detail {
+    color: #F0F6FC;
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 0;
+    font-weight: 300;
+}
+
+/* Bottom Heading */
+.arx-bottom-label {
+    margin-top: 70px;
+}
+
+.arx-secondary-headline {
+    font-family: 'Science Gothic', sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+/* Right Side Image */
+.arx-image-container {
+    flex: 0.8;
+    text-align: right;
+    padding-left: 20px;
+}
+
+.arx-character-img {
+    max-width: 100%;
+    height: auto;
+    /* This adds a glow effect to the image itself */
+    filter: drop-shadow(0 0 30px rgba(0, 229, 255, 0.3));
+    animation: arx-float 4s ease-in-out infinite;
+}
+
+
+@media (max-width: 1024px) {
+    .arx-layout-wrapper {
+        padding: 20px 30px;
+        gap: 40px;
+    }
+
+    .arx-main-headline {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .arx-feature-name {
+        font-size: 20px;
+        width: auto;
+    }
+
+    .arx-feature-detail {
+        font-size: 15px;
+    }
+
+    .arx-image-container {
+        text-align: center;
+    }
+
+    .arx-character-img {
+        max-width: 80%;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .arx-icon-circle{
+        text-align: left;
+        align-items: left;
+    }
+    .arx-layout-wrapper {
+        flex-direction: column;
+        padding: 20px;
+        text-align: left;
+    }
+
+    .arx-main-headline {
+        font-size: 24px;
+        margin-bottom: 35px;
+        letter-spacing: 2px;
+    }
+
+    .arx-features-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .arx-feature-item {
+        flex-direction: column;
+        /* align-items: center; */
+    }
+
+    .arx-feature-name {
+        font-size: 16px;
+        font-weight: 300px !important;
+    }
+
+    .arx-feature-detail {
+        font-size: 14px;
+        font-weight: 300px;
+    }
+
+    /* .arx-icon-circle {
+        margin: 0 auto 10px;
+    } */
+
+    .arx-character-img {
+        max-width: 70%;
+    }
+    /* .arx-text-block{
+        text-align: left;
+    } */
+}

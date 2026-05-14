@@ -1,0 +1,157 @@
+/* Section Styles */
+.urx-about-section {
+    background-color: #000; /* Pure black background */
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.urx-about-container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Visual Side */
+.urx-about-visual {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.urx-coin-img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    z-index: 2;
+    /* Subtle tilt effect if needed */
+    filter: drop-shadow(0 0 20px rgba(255, 165, 0, 0.2));
+    animation: arx-float 4s ease-in-out infinite;
+}
+
+.urx-visual-glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(5, 180, 200, 0.2) 0%, transparent 70%);
+    filter: blur(50px);
+    z-index: 1;
+    top: -20%;
+}
+
+/* Content Side */
+.urx-about-content {
+    flex: 1;
+}
+
+.urx-about-title {
+    font-family: 'Borned', sans-serif; /* Futuristic Font */
+    color: #fff;
+    font-size: 32px;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    font-weight: 400;
+}
+
+.urx-title-accent {
+     background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.urx-about-description {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.8;
+    font-family: 'Science Gothic', sans-serif;
+    margin-bottom: 35px;
+    font-weight: 300;
+    max-width: 550px;
+}
+
+/* Button with Gradient */
+.urx-about-btn {
+    background: linear-gradient(124.93deg, #05B4C8 12.67%, #00376B 87.18%);
+    color: #fff;
+    border: none;
+    padding: 12px 60px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: 'Science Gothic', sans-serif;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.urx-about-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(5, 180, 200, 0.4);
+}
+/* ================== RESPONSIVE DESIGN ================== */
+
+/* Mobile Devices (768px and below) */
+@media screen and (max-width: 768px) {
+    .urx-about-container {
+        /* column-reverse se text upar aur image niche aa jayegi */
+        flex-direction: column-reverse; 
+        text-align: center;
+        gap: 40px;
+    }
+
+    .urx-about-content {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* Content ko center karne ke liye */
+    }
+
+    .urx-about-visual {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .urx-coin-img {
+        max-width: 250px; /* Mobile par coin thoda chota dikhega */
+    }
+
+    .urx-about-title {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .urx-about-description {
+        font-size: 15px;
+        line-height: 1.6;
+        padding: 0 10px;
+    }
+}
+
+/* Extra Small Phones (480px and below) */
+@media screen and (max-width: 480px) {
+    .urx-about-section {
+        padding: 40px 15px;
+    }
+
+
+    .urx-about-description{
+        text-align: left;
+    }
+    .urx-about-title {
+        font-size: 22px;
+        margin: 0px;
+    }
+
+    .urx-about-btn {
+        width: 100%; /* Button full width on small phones */
+        max-width: 200px;
+    }
+    
+
+
+}
